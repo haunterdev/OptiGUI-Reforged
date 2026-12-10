@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="optigui_reforged"
+version="${version}"
+displayName="OptiGUI Reforged"
+authors="xy, opekope2 (OptiGUI)"
+description='''
+Custom GUI textures from resource packs. Reads OptiFine custom GUI packs (optifine/gui/container) and OptiGUI packs (gui/*.ini), so a chest, furnace, villager or any other screen can change its look by name, biome, height, date, entity variant and more.
+
+A 1.20.1 port of OptiGUI by opekope2, under the MIT license.
+'''
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.optigui_reforged]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.10,)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.optigui_reforged]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="CLIENT"

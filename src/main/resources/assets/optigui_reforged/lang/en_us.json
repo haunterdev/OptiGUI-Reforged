@@ -1,0 +1,6 @@
+{
+  "key.categories.optigui_reforged": "OptiGUI Reforged",
+  "key.optigui_reforged.inspect": "Copy GUI inspection to clipboard",
+  "optigui_reforged.toast.inspector.title": "OptiGUI Inspector",
+  "optigui_reforged.toast.inspector.description": "Inspection copied to clipboard"
+}
